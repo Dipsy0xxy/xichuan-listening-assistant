@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local test captures / personal material must never be committed
+_dev/
+evidence-raw/
+*.har
+*.cookies
