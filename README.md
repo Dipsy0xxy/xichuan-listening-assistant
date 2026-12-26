@@ -12,6 +12,15 @@
 >
 > v2.2.0 已知验证缺口：单篇三种题型均已真实验证；作业列表「逐篇独立题型」的混合批量路径仍待下一批未完成任务端到端验证。
 
+> ### ⚠️ 先安装篡改猴（Tampermonkey），这不是下载就能直接运行的软件
+>
+> 1. 在**电脑版 Edge / Chrome** 安装 [Tampermonkey（篡改猴）扩展](https://www.tampermonkey.net/)。
+> 2. 登录 `https://ting.xichuanwh.com/`，再打开下面的 **Raw 安装链接**，在 Tampermonkey 的安装页点「安装」：
+>    <https://raw.githubusercontent.com/Dipsy0xxy/xichuan-listening-assistant/main/userscript/xichuan-listening-assistant.user.js>
+> 3. 刷新习传听力页面，右下角会出现「🎧 习传听力参考」按钮。
+>
+> 手机浏览器一般不能使用篡改猴脚本，请用电脑。还没装篡改猴的人只需要先看这三步；已经装了的人直接点第 2 步的安装链接。
+
 ![作业列表右侧面板：每篇有勾选框和独立的题型下拉（选择题/填缝题/听写题）](docs/images/worklist-types.png)
 
 *截图已脱敏（账号名、头像、学校信息已覆盖）。*
